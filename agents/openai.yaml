@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业活动快剪"
+  short_description: "在达芬奇中按活动流程选镜卡点，复用包装并集中审核，减少重复审看与返工"
+  default_prompt: "使用 $corporate-event-fastcut，按我的选镜标准和当前项目要求完成活动快剪。"
